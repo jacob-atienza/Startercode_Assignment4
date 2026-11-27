@@ -1,11 +1,16 @@
 [build-system]
 requires=["setuptools>=61"]
 build-backend="setuptools.build_meta"
+
 [project]
 name="movie-booking-system"
 version="1.0.0"
 description="Assignment starter repository"
 readme = "README.md"
 requires-python = ">=3.10"
-[tools.setuptools.packages.find]
+
+[project.scripts]
+movie-booking = "movie_booking.cli:main"
+
+[tool.setuptools.packages.find]
 where = ["src"]
