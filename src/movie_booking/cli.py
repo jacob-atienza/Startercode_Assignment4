@@ -15,6 +15,6 @@ def main():
     movie = Movie(args.movie_title, args.available_seats)
     customer = Customer(args.customer_name, args.customer_age)
     booking_system = BookingSystem()
-    result = booking_system.book_ticket(booking_system, customer, movie, args.ticket_quantity)
+    result = booking_system.book_ticket(customer, movie, args.ticket_quantity)
     print(result)
 
